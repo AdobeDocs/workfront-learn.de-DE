@@ -1,9 +1,8 @@
 ---
-source-git-commit: 0c963b3f3c4e4367e21040e36d8a23fac7eb759c
+source-git-commit: bd651d786270bc9ef2a4ae08efbd84be90916fe6
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 95%
-
+source-wordcount: '167'
+ht-degree: 80%
 ---
 # Master-Dauertypen und Aufgabenbeschr채nkungen - FREIGEGEBEN
 
@@ -17,10 +16,10 @@ In diesem Video lernen Sie Folgendes 체ber die Laufzeittypen und Aufgabenbeschr�
 * Best Practices f체r ihre Verwendung
 
 
->[!VIDEO](https://video.tv.adobe.com/v/3422825/?captions=ger&quality=12&learn=on&enablevpops=1)
+>[!VIDEO](https://video.tv.adobe.com/v/3508297/?captions=ger&quality=12&learn=on&enablevpops=1)
 
 
-Informationen zum Erstellen einer Ansicht mit Dauertypen und Aufgabenbeschr채nkungen finden Sie unter [Erstellen einer einfachen Ansicht](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view.html?lang=de) in der Aktivit채t **Ansicht mit Dauertypen und Aufgabenbeschr채nkungen**.
+Informationen zum Erstellen einer Ansicht mit Dauertypen und Aufgabenbeschr채nkungen finden Sie unter [Erstellen einer einfachen Ansicht](https://experienceleague.adobe.com/de/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view) in der Aktivit채t **Ansicht mit Dauertypen und Aufgabenbeschr채nkungen**.
 
 Einzelheiten zu den Laufzeittypen finden Sie unter [Aufgabendauer und Laufzeittypen](https://experienceleague.adobe.com/docs/workfront/using/manage-work/tasks/task-duration-and-duration-types/task-duration-duration-type.html?lang=de).
 
