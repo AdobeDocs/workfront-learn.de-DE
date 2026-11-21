@@ -19,7 +19,7 @@ In diesem Video lernen Sie Folgendes 체ber die Laufzeittypen und Aufgabenbeschr�
 >[!VIDEO](https://video.tv.adobe.com/v/3420986/?quality=12&learn=on&enablevpops=1)
 
 
-Informationen zum Erstellen einer Ansicht mit Dauertypen und Aufgabenbeschr채nkungen finden Sie unter [Erstellen einer einfachen Ansicht](https://experienceleague.adobe.com/en/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view) in der Aktivit채t **Ansicht mit Dauertypen und Aufgabenbeschr채nkungen**.
+Informationen zum Erstellen einer Ansicht mit Dauertypen und Aufgabenbeschr채nkungen finden Sie unter [Erstellen einer einfachen Ansicht](https://experienceleague.adobe.com/de/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view#activity-3-create-a-duration-types-and-task-constraints-view) in der Aktivit채t **Ansicht mit Dauertypen und Aufgabenbeschr채nkungen**.
 
 Einzelheiten zu den Laufzeittypen finden Sie unter [Aufgabendauer und Laufzeittypen](https://experienceleague.adobe.com/docs/workfront/using/manage-work/tasks/task-duration-and-duration-types/task-duration-duration-type.html?lang=de).
 
