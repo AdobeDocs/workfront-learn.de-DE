@@ -28,19 +28,17 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 autotag-review: '2026-05-06T02:12:30.619Z'
-source-git-commit: 03d522789acef5234d60733543ad10bf4bb8e092
+source-git-commit: f03009abbb6bf1d008b3ff708ab196a1aefd91ef
 workflow-type: tm+mt
-source-wordcount: 736
-ht-degree: 96%
-
+source-wordcount: '738'
+ht-degree: 95%
 ---
-
 # Erkunden des einfachen Textmodus für Ansichten in Workfront
 
 
 >[!PREREQUISITES]
 >
->* [Erkunden von Workfront-Berichterstellungselementen](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/reporting-elements.html?lang=de)
+>* [Workfront-Berichterstellungselemente erkunden](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/reporting-elements.html?lang=de)
 >* [Erkunden von Berichtskomponenten in Workfront](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/reporting-components.html?lang=de)
 >* [Erstellen einer einfachen Ansicht](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/reporting/basic-reporting/create-a-basic-view.html?lang=de)
 
@@ -57,9 +55,9 @@ In diesem Video lernen Sie Folgendes:
 * Was die Binnenmajuskel-Schreibweise ist
 * Einige _Code-Blöcke für den Textmodus_, die Sie in Ihren Berichtsansichten verwenden können
 
->[!VIDEO](https://video.tv.adobe.com/v/3470797/?captions=ger&quality=12&learn=on&enablevpops=0)
+>[!VIDEO](https://video.tv.adobe.com/v/3410571/?quality=12&learn=on&enablevpops=0)
 
-## Aktivitäten: Grundlegendes zum einfachen Textmodus für Ansichten
+## Aktivitäten vom Typ „Grundlegender Textmodus für Ansichten in Workfront&quot;
 
 ### Aufgabe – Ansicht mit 4 übergeordneten Elementen
 
