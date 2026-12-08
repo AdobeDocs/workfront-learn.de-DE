@@ -62,19 +62,19 @@ ISBLANK({description})
 
 Der Textausdruck CONTAINS enthält den Namen des Ausdrucks, das gesuchte Wort oder die gesuchte Wortgruppe und das Feld, in dem gesucht werden soll.
 
-**CONTAINS(„Phrase“,{fields})**
+**ENTHÄLT(„Satz“,{fields})**
 
 Stellen Sie sicher, dass Sie das gesuchte Wort oder die gesuchte Wortgruppe in Anführungszeichen setzen. Andernfalls ist der Ausdruck nicht gültig.
 
 Im obigen Beispiel (Suche nach „Wohltätigkeitsveranstaltung“ in der Projektbeschreibung) lautet der Ausdruck:
 
-**CONTAINS(„Wohltätigkeitsveranstaltung“,{description})**
+**ENTHÄLT(„Wohltätigkeitsveranstaltung“,{description})**
 
 ![Workload Balancer mit Nutzungsbericht](assets/isblank04.png)
 
 **Hinweis**: Beim CONTAINS-Ausdruck wird zwischen Groß- und Kleinschreibung unterschieden. Wenn beispielsweise „Wohltätigkeitsveranstaltung“ im Beschreibungsfeld großgeschrieben ist, schreiben Sie diesen Satz im Ausdruck groß.
 
-**CONTAINS(„Wohltätigkeitsveranstaltung“,{description})**
+**ENTHÄLT(„Wohltätigkeitsveranstaltung“,{description})**
 
 Die Ausdrücke ISBLANK und CONTAINS eignen sich gut, wenn Sie sehen möchten, ob ein Wert überhaupt vorhanden ist. Es kann jedoch nützlicher sein zu wissen, was der Wert ist, ihn tatsächlich zu sehen oder eine Art Deskriptor zu haben, um bessere Einblicke zu erhalten.
 
